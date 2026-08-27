@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · EUCMD Young Adults</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../">EUCMD Young Adults</a>
+    <nav class="nav-links">
+      <a href="../">Home</a>
+      <a href="../dashboard/">Dashboard</a>
+      <a href="../login/" class="active">Sign in</a>
+      <a class="btn btn-gold" href="../join/">Join</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+<h1>Sign in</h1>
+<p>Welcome back. Continue Growing Deep from where you left off.</p>
+<form action="../dashboard/" method="get">
+  <label>Email<input type="email" name="email" autocomplete="email" required></label>
+  <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+  <button class="btn btn-gold" type="submit">Sign in</button>
+</form>
+<div class="auth-links">
+  <a href="../forgot-password/">Forgot password</a>
+  <a href="../claim-account/">Claim account</a>
+  <a href="../join/">Join</a>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">EUCMD Young Adults · Growing Deep</div>
+</footer>
+</body>
+</html>
